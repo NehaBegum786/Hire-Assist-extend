@@ -1,6 +1,6 @@
-# AI Resume Analyzer & Job Recommender
+# AI Resume Analyzer & Job Recommender 🚀
 
-A full-stack web application that analyzes resumes using AI and recommends matching jobs.
+Welcome to the **AI Resume Analyzer & Job Recommender**! This intelligent full-stack web application leverages the power of AI to transform the job search experience. By analyzing your uploaded resume using Google Gemini, the application extracts key skills, identifies core experiences, and evaluates your overall professional profile. It then seamlessly integrates with the Adzuna Jobs API to provide real-time, tailored job recommendations that perfectly align with your strengths and career goals. Whether you are a job seeker looking to optimize your applications or someone exploring new career paths, this tool acts as your personal AI career advisor.
 
 ![Tech Stack](https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js)
 ![Tech Stack](https://img.shields.io/badge/Express.js-grey?style=flat&logo=express)
